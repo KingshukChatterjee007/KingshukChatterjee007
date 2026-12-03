@@ -11,25 +11,8 @@
 
 </div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
-</p>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&lines=Bankai+Daiguren+Hy%C5%8Drinmaru;Reign+over+the+frosted+heavens;Absolute+Zero+Engineering)](https://git.io/typing-svg)
-
-<img src="./Toshiro%20Hitsugaya%20Bankai%20GIF%20-%20Toshiro%20Hitsugaya%20Hitsugaya%20Bankai%20-%20Discover%20%26%20Share%20GIFs.gif" width="100%" alt="Toshiro Hitsugaya Bankai" />
-
-</div>
-
-> <font color="#00D2FF">Spanning machine learning research, bare-metal systems, and full-stack architecture—bridging complex engineering with absolute precision.</font>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
-</p>
-
-### <font color="#00D2FF">❄️ TECH ARSENAL</font>
+### <font color="#00D2FF"> TECH ARSENAL</font>
 
 | Realm | Domain & Tech Stack |
 | :--- | :--- |
@@ -42,7 +25,7 @@
   <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
 </p>
 
-### <font color="#00D2FF">❄️ ACADEMIC & RESEARCH HIGHLIGHTS</font>
+### <font color="#00D2FF"> ACADEMIC & RESEARCH HIGHLIGHTS</font>
 
 * **<font color="#80E5FF">Stock Earnings Forecasting via News Factor Analyzing Model</font>** — Published in *Elsevier Procedia Computer Science (Vol. 267, 2026)* · Presented at *ICMLDE 2025*. Applied NLP sentiment analysis and quantitative financial indicators to build an ML earnings forecasting model [<font color="#80E5FF">ScienceDirect Open Access Paper</font>](https://www.sciencedirect.com/science/article/pii/S1877050926020521) · [<font color="#80E5FF">Scopus author profile</font>](https://www.scopus.com/authid/detail.uri?authorId=60765441900)
 
@@ -56,7 +39,7 @@
   <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
 </p>
 
-### <font color="#00D2FF">❄️ FEATURED PROJECTS</font>
+### <font color="#00D2FF"> FEATURED PROJECTS</font>
 
 | Project | Domain | Description | Tech Stack |
 | :--- | :--- | :--- | :--- |
@@ -72,7 +55,7 @@
   <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
 </p>
 
-### <font color="#00D2FF">❄️ EXPERIENCE</font>
+### <font color="#00D2FF"> EXPERIENCE</font>
 
 *  **<font color="#80E5FF">Full Stack Developer (Part-Time)</font>** · *Nexveda Technologies* *(Jan 2026 – Present)* Architecting full-stack education platforms using React.js, Python, MongoDB, and PostgreSQL.
 
@@ -83,9 +66,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/andrei-br/andrei-br/main/assets/line.gif" width="100%" />
 </p>
-
-<div align="center">
-
-> *"Do you understand now the difference in our power?"*
 
 </div>
