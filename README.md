@@ -2,7 +2,7 @@
 
 # <font color="#00D2FF"> KINGSHUK CHATTERJEE </font>
 ### **<font color="#80E5FF">Software Developer · ML Engineer · Systems Architect</font>**
-📍 *<font color="#00D2FF">Quatre Bornes, Mauritius</font>*
+📍 *<font color="#00D2FF">Quatre Bornes, Mauritius-India</font>*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kingshuk-chatterjee-124101286/)
 [![GitHub](https://img.shields.io/badge/GitHub-00D2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/KingshukChatterjee007)
